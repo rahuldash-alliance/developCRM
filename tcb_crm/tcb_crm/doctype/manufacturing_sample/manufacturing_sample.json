@@ -1,0 +1,1212 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "MANU-.#####",
+ "creation": "2025-11-01 10:37:02.208216",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_qmcr",
+  "manufacturing_sample_id",
+  "specification_available",
+  "sample_received",
+  "column_break_uoar",
+  "incoming_sample_specification",
+  "want_to_create_product_",
+  "show_incoming_sample_sheet",
+  "send_for_manufacturing_sample",
+  "incoming_sample_data_section",
+  "incoming_sample_display",
+  "section_break_iwbk",
+  "bag_material",
+  "bag_type",
+  "stitching_type",
+  "valve_or_open_mouth",
+  "bottom_patch_type",
+  "valve_type",
+  "valve_material",
+  "valve_direction",
+  "potential_quantity",
+  "number_of_sample",
+  "bag_volume",
+  "manufacturing_bag_volume",
+  "column_break_yr89",
+  "number_of_ply",
+  "first_ply",
+  "second_ply",
+  "third_ply",
+  "fourth_ply",
+  "length",
+  "width",
+  "stitch_single_fold_mm",
+  "top_patch",
+  "bottom_patch",
+  "valve_depth",
+  "extended_valve",
+  "pocket",
+  "gusset",
+  "perforation",
+  "bopp_micron",
+  "first_ply_gsm",
+  "lamination_gsm",
+  "second_ply_gsm",
+  "third_ply_gsm",
+  "fourth_ply_gsm",
+  "bag_overlap",
+  "additional_details_section",
+  "packing",
+  "colour_of_base_fabric",
+  "uv_s",
+  "uv_",
+  "griptech",
+  "gsm_for_griptech",
+  "column_break_kt6h",
+  "strength_weft",
+  "strength_warp",
+  "strength_patch",
+  "strength_seam",
+  "printing_colour_back",
+  "printing_colour_front",
+  "printing_colour_patch",
+  "calculations_for_block_bottom_bags_section",
+  "length_patch_top",
+  "length_patch_bottom",
+  "tube_centre_width",
+  "cut_length",
+  "patch_width",
+  "flat_fabric_width",
+  "column_break_q4bo",
+  "markup_for_cut_length",
+  "markup_for_flat_fabric_width",
+  "markup_for_length_patch_top",
+  "markup_for_top_patch_fabric_width",
+  "markup_for_bottom_patch_fabric_width",
+  "markup_for_bottom_patch_fabric_length",
+  "valve_size_calculation_section",
+  "length_of_valve",
+  "top_patch_area",
+  "bottom_patch_area",
+  "fabric_area",
+  "second_ply_area",
+  "third_ply_area",
+  "fourth_ply_area",
+  "patch_area",
+  "valve_area",
+  "bopp_area",
+  "column_break_wub9",
+  "markup_for_length_of_valve",
+  "markup_for_second_ply_area",
+  "markup_for_third_ply_area",
+  "markup_for_fourth_ply_area",
+  "markup_for_bopp_weight",
+  "markup_for_polymer_weight",
+  "markup_for_yarn",
+  "weight_calculation_section",
+  "fabric_weight",
+  "patch_weight",
+  "polymer_weight",
+  "second_ply_weight",
+  "third_ply_weight",
+  "fourth_ply_weight",
+  "strip_weight",
+  "column_break_inln",
+  "glue_weight",
+  "valve_weight",
+  "yarn_weight",
+  "bag_fabric_weight",
+  "bopp_weight",
+  "total_weight_calculation_section",
+  "total_weight",
+  "column_break_gyy1",
+  "considered_bag_weight",
+  "other_information_section",
+  "item_description",
+  "column_break_ogbk",
+  "remarks",
+  "mb_section",
+  "mb_cut_length",
+  "mb_width",
+  "mb_lami_gsm",
+  "mb_wt",
+  "mb_mtr_wt",
+  "top_section",
+  "top_fabric_gsm",
+  "top_length",
+  "top_width",
+  "top_lami_gsm",
+  "top_patch_wt",
+  "bottom_section",
+  "bottom_fabric_gsm",
+  "bottom_length",
+  "bottom_width",
+  "bottom_lami_gsm",
+  "bottom_patch_wt",
+  "valve_section",
+  "valve_fabric_gsm",
+  "valve_length_depth",
+  "valve_width",
+  "valve_lami_gsm",
+  "valve_mb_wt"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_qmcr",
+   "fieldtype": "Section Break",
+   "label": "Information"
+  },
+  {
+   "description": "Auto Generated \u2714\ufe0f",
+   "fieldname": "manufacturing_sample_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Manufacturing Sample ID",
+   "no_copy": 1,
+   "placeholder": "Manufacturing Sample ID"
+  },
+  {
+   "fieldname": "specification_available",
+   "fieldtype": "Select",
+   "label": " Specification Available",
+   "options": "\nYes\nNo",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "sample_received",
+   "fieldtype": "Select",
+   "label": "Sample Received",
+   "options": "\nYes\nNo",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "column_break_uoar",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "show_incoming_sample_sheet",
+   "fieldtype": "Check",
+   "label": "Show Incoming Sample Sheet"
+  },
+  {
+   "default": "0",
+   "fieldname": "want_to_create_product_",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Want to Create Item ?"
+  },
+  {
+   "fieldname": "incoming_sample_specification",
+   "fieldtype": "Link",
+   "label": "Incoming Sample/ Specification",
+   "options": "Incoming Sample",
+   "placeholder": "Search Incoming Sample/Specification..."
+  },
+  {
+   "fieldname": "section_break_iwbk",
+   "fieldtype": "Section Break",
+   "label": "Manufacturing Sample Sheet"
+  },
+  {
+   "default": "--None--",
+   "fieldname": "bag_material",
+   "fieldtype": "Select",
+   "label": "Bag Material",
+   "options": "--None--\nPaper\nPP\nBOPP\nOther"
+  },
+  {
+   "default": "--None--",
+   "fieldname": "bag_type",
+   "fieldtype": "Select",
+   "label": "Bag Type",
+   "options": "--None--\nBack Seam\nBack Seam with Stitch\nCircular\nStitched\nStitched with Gusset\nOther"
+  },
+  {
+   "default": "--None--",
+   "depends_on": "eval:doc.bag_type==\"Back Seam with Stitch\" || doc.bag_type == \"Stitched\" || doc.bag_type == \"Stitched with Gusset\"",
+   "fieldname": "stitching_type",
+   "fieldtype": "Select",
+   "label": "Stitching Type",
+   "options": "--None--\nEasy Open\nSingle Fold\nDouble fold"
+  },
+  {
+   "default": "--None--",
+   "fieldname": "valve_or_open_mouth",
+   "fieldtype": "Select",
+   "label": "Valve or Open Mouth",
+   "options": "--None--\nValve\nOpen Mouth"
+  },
+  {
+   "default": "--None--",
+   "fieldname": "bottom_patch_type",
+   "fieldtype": "Select",
+   "label": "Bottom Patch Type",
+   "options": "--None--\nNormal\nPaper\nMatelic\nHolographic\nOthers"
+  },
+  {
+   "default": "--None--",
+   "depends_on": "eval:doc.valve_or_open_mouth ==\"Valve\"\n",
+   "fieldname": "valve_type",
+   "fieldtype": "Select",
+   "label": "Valve Type",
+   "options": "--None--\nNormal\nExtended\nPocket\nOther"
+  },
+  {
+   "default": "--None--",
+   "depends_on": "eval:doc.valve_or_open_mouth ==\"Valve\"\n",
+   "fieldname": "valve_material",
+   "fieldtype": "Select",
+   "label": "Valve Material",
+   "options": "--None--\nPaper\nPP\nBOPP\nPE\nNon Woven\nOthers"
+  },
+  {
+   "default": "--None--",
+   "depends_on": "eval:doc.valve_or_open_mouth ==\"Valve\"\n",
+   "fieldname": "valve_direction",
+   "fieldtype": "Select",
+   "label": "Valve Direction",
+   "options": "--None--\nLeft\nRight"
+  },
+  {
+   "fieldname": "potential_quantity",
+   "fieldtype": "Int",
+   "label": "Potential Quantity",
+   "placeholder": "e.g. 300,1000,4000"
+  },
+  {
+   "fieldname": "number_of_sample",
+   "fieldtype": "Int",
+   "label": "Quantity of Sample",
+   "placeholder": "e.g. 10,80,100"
+  },
+  {
+   "fieldname": "column_break_yr89",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "--None--",
+   "fieldname": "number_of_ply",
+   "fieldtype": "Select",
+   "label": " Number Of Ply",
+   "options": "--None--\n1\n2\n3\n4"
+  },
+  {
+   "default": "--None--",
+   "depends_on": "eval:doc.number_of_ply == \"1\" || doc.number_of_ply == \"2\" || doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "first_ply",
+   "fieldtype": "Select",
+   "label": "First Ply",
+   "options": "--None--\nPP\nPaper\nLDPE\nNon Woven\nother"
+  },
+  {
+   "default": "--None--",
+   "depends_on": "eval:doc.number_of_ply == \"2\" || doc.number_of_ply ==  \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "second_ply",
+   "fieldtype": "Select",
+   "label": "Second Ply",
+   "options": "--None--\nPP\nPaper\nLDPE\nNon Woven\nother"
+  },
+  {
+   "default": "--None--",
+   "depends_on": "eval:doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "third_ply",
+   "fieldtype": "Select",
+   "label": "Third Ply",
+   "options": "--None--\nPP\nPaper\nLDPE\nNon Woven\nother"
+  },
+  {
+   "default": "--None--",
+   "depends_on": "eval:doc.number_of_ply == \"4\"",
+   "fieldname": "fourth_ply",
+   "fieldtype": "Select",
+   "label": "Fourth Ply",
+   "options": "--None--\nPP\nPaper\nLDPE\nNon Woven\nother"
+  },
+  {
+   "fieldname": "length",
+   "fieldtype": "Float",
+   "label": "Length",
+   "placeholder": "e.g. 630,700",
+   "precision": "1"
+  },
+  {
+   "fieldname": "width",
+   "fieldtype": "Float",
+   "label": "Width",
+   "placeholder": "e.g. 500,800",
+   "precision": "1"
+  },
+  {
+   "depends_on": "eval:doc.bag_type==\"Back Seam with Stitch\" || doc.bag_type == \"Stitched\" || doc.bag_type == \"Stitched with Gusset\"",
+   "fieldname": "stitch_single_fold_mm",
+   "fieldtype": "Float",
+   "label": "Stitch Single fold mm",
+   "placeholder": "Stitch Single fold mm",
+   "precision": "1"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "top_patch",
+   "fieldtype": "Float",
+   "label": "Top Width",
+   "placeholder": "Top Patch",
+   "precision": "1"
+  },
+  {
+   "fieldname": "bottom_patch",
+   "fieldtype": "Float",
+   "label": "Bottom Width",
+   "placeholder": "Bottom Patch",
+   "precision": "1"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "valve_depth",
+   "fieldtype": "Float",
+   "label": "Valve Depth",
+   "placeholder": "Valve Depth",
+   "precision": "1"
+  },
+  {
+   "depends_on": "eval: doc.valve_or_open_mouth == \"Valve\" && doc.valve_type==\"Extended\"\n",
+   "fieldname": "extended_valve",
+   "fieldtype": "Float",
+   "label": "Extended Valve",
+   "placeholder": "Extended Valve",
+   "precision": "1"
+  },
+  {
+   "depends_on": "eval:doc.bag_type==\"Stitched with Gusset\"\n",
+   "fieldname": "gusset",
+   "fieldtype": "Float",
+   "label": "Gusset",
+   "placeholder": "Gusset",
+   "precision": "1"
+  },
+  {
+   "fieldname": "perforation",
+   "fieldtype": "Float",
+   "label": "Perforation",
+   "placeholder": "Perforation",
+   "precision": "1"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.bag_material==\"BOPP\"\n",
+   "fieldname": "bopp_micron",
+   "fieldtype": "Float",
+   "label": "BOPP Micron",
+   "placeholder": "BOPP Micron",
+   "precision": "1"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"1\" || doc.number_of_ply == \"2\" || doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "first_ply_gsm",
+   "fieldtype": "Float",
+   "label": "First/Fabric GSM",
+   "placeholder": "First Ply GSM",
+   "precision": "1"
+  },
+  {
+   "fieldname": "lamination_gsm",
+   "fieldtype": "Float",
+   "label": "Lamination GSM",
+   "placeholder": "Lamination GSM",
+   "precision": "1"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"2\" || doc.number_of_ply ==  \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "second_ply_gsm",
+   "fieldtype": "Float",
+   "label": "Second Ply GSM",
+   "placeholder": "Second Ply GSM",
+   "precision": "1"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "third_ply_gsm",
+   "fieldtype": "Float",
+   "label": "Third Ply GSM",
+   "placeholder": "Third Ply GSM",
+   "precision": "1"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"4\"",
+   "fieldname": "fourth_ply_gsm",
+   "fieldtype": "Float",
+   "label": "Fourth Ply GSM",
+   "placeholder": "Fourth Ply GSM",
+   "precision": "1"
+  },
+  {
+   "default": "20",
+   "fieldname": "bag_overlap",
+   "fieldtype": "Float",
+   "label": "Bag Overlap",
+   "precision": "1"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "additional_details_section",
+   "fieldtype": "Section Break",
+   "label": "Additional Details"
+  },
+  {
+   "default": "--None--",
+   "fieldname": "packing",
+   "fieldtype": "Select",
+   "label": "Packing",
+   "options": "--None--\nPallet\nBale\nOthers"
+  },
+  {
+   "default": "--None--",
+   "fieldname": "colour_of_base_fabric",
+   "fieldtype": "Select",
+   "label": "Colour of Base Fabric",
+   "options": "--None--\nWhite\nBlack\nGreen\nRed\nYellow\nPink\nGray\nTransparent\nBrown"
+  },
+  {
+   "default": "--None--",
+   "fieldname": "uv_s",
+   "fieldtype": "Select",
+   "label": " UV s",
+   "options": "--None--\nYes\nNo"
+  },
+  {
+   "depends_on": "eval:doc.uv_s == \"Yes\"",
+   "fieldname": "uv_",
+   "fieldtype": "Data",
+   "label": "UV %"
+  },
+  {
+   "default": "--None--",
+   "fieldname": "griptech",
+   "fieldtype": "Select",
+   "label": "GripTech",
+   "options": "--None--\nYes\nNo"
+  },
+  {
+   "depends_on": "eval:doc.griptech == \"Yes\"",
+   "fieldname": "gsm_for_griptech",
+   "fieldtype": "Data",
+   "label": "GSM for Griptech"
+  },
+  {
+   "fieldname": "column_break_kt6h",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "strength_weft",
+   "fieldtype": "Float",
+   "label": "Strength Weft",
+   "precision": "1"
+  },
+  {
+   "fieldname": "strength_warp",
+   "fieldtype": "Float",
+   "label": "Strength Warp",
+   "precision": "1"
+  },
+  {
+   "fieldname": "strength_patch",
+   "fieldtype": "Float",
+   "label": "Strength patch",
+   "precision": "1"
+  },
+  {
+   "depends_on": "eval:doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\"",
+   "fieldname": "strength_seam",
+   "fieldtype": "Float",
+   "label": "Strength seam",
+   "precision": "1"
+  },
+  {
+   "fieldname": "printing_colour_back",
+   "fieldtype": "Float",
+   "label": "Printing Colour back",
+   "precision": "1"
+  },
+  {
+   "fieldname": "printing_colour_front",
+   "fieldtype": "Float",
+   "label": "Printing Colour front",
+   "precision": "1"
+  },
+  {
+   "fieldname": "printing_colour_patch",
+   "fieldtype": "Float",
+   "label": "Printing Colour Patch",
+   "precision": "1"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "calculations_for_block_bottom_bags_section",
+   "fieldtype": "Section Break",
+   "label": "Calculations for block bottom bags"
+  },
+  {
+   "default": "0.00",
+   "depends_on": "eval:doc.bag_type == \"Back Seam with Stitch\"|| doc.bag_type == \"Stitched\"|| doc.bag_type == \"Stitched with Gusset\"",
+   "fieldname": "tube_centre_width",
+   "fieldtype": "Float",
+   "label": "Tube centre width",
+   "placeholder": "This field is calculated upon save",
+   "precision": "2"
+  },
+  {
+   "default": "40.00",
+   "depends_on": "eval:doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\"|| doc.bag_type == \"Stitched with Gusset\"",
+   "fieldname": "flat_fabric_width",
+   "fieldtype": "Float",
+   "label": "Flat Fabric Width",
+   "placeholder": "This field is calculated upon save",
+   "precision": "2"
+  },
+  {
+   "fieldname": "column_break_q4bo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "5",
+   "depends_on": "eval:doc.bag_type && doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "markup_for_top_patch_fabric_width",
+   "fieldtype": "Float",
+   "label": "Markup for Top Patch Fabric Width",
+   "precision": "2"
+  },
+  {
+   "default": "5",
+   "depends_on": "eval:doc.bag_type;",
+   "fieldname": "markup_for_bottom_patch_fabric_width",
+   "fieldtype": "Float",
+   "label": "Markup for Bottom Patch Fabric Width",
+   "precision": "2"
+  },
+  {
+   "default": "5",
+   "depends_on": "eval:doc.bag_type;",
+   "fieldname": "markup_for_bottom_patch_fabric_length",
+   "fieldtype": "Float",
+   "label": "Markup for Bottom Patch Fabric Length",
+   "precision": "2"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "valve_size_calculation_section",
+   "fieldtype": "Section Break",
+   "label": "Valve Size Calculation"
+  },
+  {
+   "default": "15",
+   "depends_on": "eval:doc.valve_or_open_mouth == \"Valve\"\n\n",
+   "fieldname": "length_of_valve",
+   "fieldtype": "Float",
+   "label": "Length of valve",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:(doc.number_of_ply == \"1\"|| doc.number_of_ply == \"2\"|| doc.number_of_ply == \"3\"|| doc.number_of_ply == \"4\") && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\" || doc.bag_type == \"Circular\" || doc.bag_type == \"Stitched\"|| doc.bag_type == \"Stitched with Gusset\"|| doc.bag_type == \"Other\" || doc.valve_or_open_mouth == \"Valve\")",
+   "fieldname": "fabric_area",
+   "fieldtype": "Float",
+   "label": "Fabric Area",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "valve_area",
+   "fieldtype": "Float",
+   "label": "Valve Area",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.bag_type == \"Back Seam with Stitch\"|| doc.bag_type == \"Stitched\" || doc.bag_type == \"Stitched with Gusset\" || doc.bag_material == \"BOPP\"",
+   "fieldname": "bopp_area",
+   "fieldtype": "Float",
+   "label": "BOPP Area",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "fieldname": "column_break_wub9",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "15",
+   "depends_on": "eval:doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "markup_for_length_of_valve",
+   "fieldtype": "Int",
+   "label": "Markup for Length of valve"
+  },
+  {
+   "default": "10",
+   "depends_on": "eval:(doc.number_of_ply == \"2\"|| doc.number_of_ply == \"3\"|| doc.number_of_ply == \"4\") && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\" || doc.bag_type == \"Circular\"|| doc.bag_type == \"Stitched\" || doc.bag_type == \"Stitched with Gusset\"|| doc.bag_type == \"Other\" || doc.valve_or_open_mouth == \"Valve\")",
+   "fieldname": "markup_for_second_ply_area",
+   "fieldtype": "Int",
+   "label": "Markup for Second Ply Area"
+  },
+  {
+   "default": "0.91",
+   "depends_on": "eval:doc.bag_material == \"BOPP\"",
+   "fieldname": "markup_for_bopp_weight",
+   "fieldtype": "Float",
+   "label": "Markup for BOPP Weight",
+   "precision": "2"
+  },
+  {
+   "default": "2",
+   "depends_on": "eval:doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\" || doc.bag_type == \"Circular\"|| doc.bag_type == \"Stitched\"|| doc.bag_type == \"Stitched with Gusset\"|| doc.bag_type == \"Other\" || doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "markup_for_polymer_weight",
+   "fieldtype": "Int",
+   "label": "Markup for Polymer Weight"
+  },
+  {
+   "default": "0.005",
+   "depends_on": "eval:doc.bag_type == \"Back Seam with Stitch\"|| doc.bag_type == \"Stitched\"|| doc.bag_type == \"Stitched with Gusset\"",
+   "fieldname": "markup_for_yarn",
+   "fieldtype": "Float",
+   "label": "Markup for Yarn",
+   "precision": "3"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "weight_calculation_section",
+   "fieldtype": "Section Break",
+   "label": "Weight Calculation"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.bag_type == \"--None--\" ||doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\" ||  doc.bag_type == \"Circular\"  ||doc.bag_type == \"Stitched\"||doc.bag_type == \"Stitched with Gusset\"||doc.bag_type == \"Other\"",
+   "fieldname": "fabric_weight",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Fabric weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:(doc.number_of_ply == \"2\" || doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\") && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" ||  doc.bag_type == \"Back Seam with Stitch\"||  doc.bag_type == \"Circular\" ||doc.bag_type == \"Stitched\"||doc.bag_type == \"Stitched with Gusset\"||doc.bag_type == \"Other\")",
+   "fieldname": "second_ply_weight",
+   "fieldtype": "Float",
+   "label": "Second Ply Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0.000",
+   "depends_on": "eval:(doc.number_of_ply == \"3\"|| doc.number_of_ply == \"4\") && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" ||  doc.bag_type == \"Back Seam with Stitch\" ||  doc.bag_type == \"Circular\" ||doc.bag_type == \"Stitched\"||doc.bag_type == \"Stitched with Gusset\"||doc.bag_type == \"Other\")",
+   "fieldname": "third_ply_weight",
+   "fieldtype": "Float",
+   "label": "Third Ply Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0.000",
+   "depends_on": "eval:doc.bag_type == \"Back Seam with Stitch\"||doc.bag_type == \"Stitched\"||doc.bag_type == \"Stitched with Gusset\"",
+   "fieldname": "strip_weight",
+   "fieldtype": "Float",
+   "label": "Strip Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "fieldname": "column_break_inln",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0.000",
+   "depends_on": "eval:doc.bag_type == \"Back Seam with Stitch\"||doc.bag_type == \"Stitched\"||doc.bag_type == \"Stitched with Gusset\"",
+   "fieldname": "yarn_weight",
+   "fieldtype": "Float",
+   "label": "Yarn Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" ||  doc.bag_type == \"Circular\"||doc.bag_type == \"Stitched\"||doc.bag_type == \"Stitched with Gusset\"||doc.bag_type == \"Other\" ||doc.bag_type == \"Back Seam with Stitch\"",
+   "fieldname": "bag_fabric_weight",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Bag Fabric Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.bag_material == \"BOPP\"",
+   "fieldname": "bopp_weight",
+   "fieldtype": "Float",
+   "label": "BOPP Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "2",
+   "depends_on": "eval:doc.bag_type == \"Back Seam\"",
+   "fieldname": "glue_weight",
+   "fieldtype": "Float",
+   "label": "Glue Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "fieldname": "total_weight_calculation_section",
+   "fieldtype": "Section Break",
+   "label": "Total Weight Calculation"
+  },
+  {
+   "default": "2",
+   "fieldname": "total_weight",
+   "fieldtype": "Float",
+   "label": "Total weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "fieldname": "column_break_gyy1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "considered_bag_weight",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Considered Bag Weight",
+   "precision": "0"
+  },
+  {
+   "fieldname": "other_information_section",
+   "fieldtype": "Section Break",
+   "label": "Other Information"
+  },
+  {
+   "description": "Format: Agent/Company Name / Item / Weight / Date",
+   "fieldname": "item_description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Item Description",
+   "placeholder": "Add Description"
+  },
+  {
+   "default": "Packer Type : \nPacker Manufacturer : \nRunning Pressure : \nAutomatic Applicator : \nApplicator type : If applicator yes",
+   "description": "Packer Type : <br> \nPacker Manufacturer <br>\nRunning Pressure : <br>\nAutomatic Applicator : <br>\nApplicator type : If applicator yes",
+   "fieldname": "remarks",
+   "fieldtype": "Long Text",
+   "label": "Remarks",
+   "placeholder": "Add Remarks"
+  },
+  {
+   "depends_on": "eval:doc.valve_or_open_mouth == \"Valve\" && doc.valve_type == \"Pocket\"",
+   "fieldname": "pocket",
+   "fieldtype": "Float",
+   "label": "Pocket",
+   "placeholder": "Pocket",
+   "precision": "2"
+  },
+  {
+   "depends_on": "eval:(doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Circular\"|| doc.bag_type == \"Other\") && doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "length_patch_top",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Length - Patch top",
+   "placeholder": "This field is calculated upon save",
+   "precision": "2"
+  },
+  {
+   "depends_on": "eval:doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\"|| doc.bag_type == \"Circular\"|| doc.bag_type == \"Other\"",
+   "fieldname": "length_patch_bottom",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Length Patch - Bottom",
+   "placeholder": "This field is calculated upon save",
+   "precision": "2"
+  },
+  {
+   "default": "20",
+   "depends_on": "eval:doc.bag_type;",
+   "fieldname": "cut_length",
+   "fieldtype": "Float",
+   "label": "Cut Length",
+   "placeholder": "This field is calculated upon save",
+   "precision": "2"
+  },
+  {
+   "default": "5",
+   "depends_on": "eval:doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\"|| doc.bag_type == \"Circular\"|| doc.bag_type == \"Other\"",
+   "fieldname": "patch_width",
+   "fieldtype": "Float",
+   "label": "Patch Width",
+   "placeholder": "This field is calculated upon save",
+   "precision": "2"
+  },
+  {
+   "default": "5",
+   "depends_on": "eval:(doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\"|| doc.bag_type == \"Circular\"|| doc.bag_type == \"Other\" )&& doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "markup_for_length_patch_top",
+   "fieldtype": "Float",
+   "label": "Markup for Length - Patch top",
+   "precision": "2"
+  },
+  {
+   "default": "20",
+   "depends_on": "eval:doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\"|| doc.bag_type == \"Circular\"|| doc.bag_type == \"Stitched\"|| doc.bag_type == \"Stitched with Gusset\"|| doc.bag_type == \"Other\"",
+   "fieldname": "markup_for_cut_length",
+   "fieldtype": "Float",
+   "label": "Markup for Cut Length",
+   "precision": "2"
+  },
+  {
+   "default": "40",
+   "depends_on": "eval:doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\"",
+   "fieldname": "markup_for_flat_fabric_width",
+   "fieldtype": "Float",
+   "label": "Markup for Flat Fabric Width",
+   "precision": "2"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Circular\" || doc.bag_type == \"Other\"",
+   "fieldname": "bottom_patch_area",
+   "fieldtype": "Float",
+   "label": "Bottom Patch Area",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Circular\"|| doc.bag_type == \"Other\" || doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "patch_area",
+   "fieldtype": "Float",
+   "label": "Patch Area",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "top_patch_area",
+   "fieldtype": "Float",
+   "label": "Top Patch Area",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" ||  doc.bag_type == \"Circular\"||doc.bag_type == \"Other\"",
+   "fieldname": "patch_weight",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Patch Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "2",
+   "depends_on": "eval:doc.bag_type == \"Back Seam\"",
+   "fieldname": "polymer_weight",
+   "fieldtype": "Float",
+   "label": "Polymer Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "depends_on": "eval:doc.valve_or_open_mouth == \"Valve\"",
+   "fieldname": "valve_weight",
+   "fieldtype": "Float",
+   "hidden": 1,
+   "label": "Valve Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "mb_section",
+   "fieldtype": "Section Break",
+   "label": "MB AND TOP CALCULATION"
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified",
+   "fieldname": "mb_cut_length",
+   "fieldtype": "Data",
+   "label": "Main Body Cut Length",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "mb_width",
+   "fieldtype": "Data",
+   "label": "Main Body Width",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "mb_lami_gsm",
+   "fieldtype": "Data",
+   "label": "Main Body GSM",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "mb_wt",
+   "fieldtype": "Data",
+   "label": "Main Body Weight",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "mb_mtr_wt",
+   "fieldtype": "Data",
+   "label": "Main Body MTR Weight",
+   "read_only": 1
+  },
+  {
+   "fieldname": "top_section",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "top_fabric_gsm",
+   "fieldtype": "Data",
+   "label": "Top Fabric GSM",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "top_length",
+   "fieldtype": "Data",
+   "label": "Top Length",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "top_width",
+   "fieldtype": "Data",
+   "label": "Top Patch Width",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "top_lami_gsm",
+   "fieldtype": "Data",
+   "label": "Top GSM",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "top_patch_wt",
+   "fieldtype": "Data",
+   "label": "Top Patch Weight",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "bottom_section",
+   "fieldtype": "Section Break",
+   "label": "BOTTOM AND VALVE CALCULATION"
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "bottom_fabric_gsm",
+   "fieldtype": "Data",
+   "label": "Bottom Fabric GSM",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "bottom_length",
+   "fieldtype": "Data",
+   "label": "Bottom Length",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "bottom_width",
+   "fieldtype": "Data",
+   "label": "Bottom Patch Width",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "bottom_lami_gsm",
+   "fieldtype": "Data",
+   "label": "Bottom GSM",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "bottom_patch_wt",
+   "fieldtype": "Data",
+   "label": "Bottom Patch Weight",
+   "read_only": 1
+  },
+  {
+   "fieldname": "valve_section",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "valve_fabric_gsm",
+   "fieldtype": "Float",
+   "label": "Valve Fabric GSM",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "valve_length_depth",
+   "fieldtype": "Float",
+   "label": "Valve Length Depth",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "valve_width",
+   "fieldtype": "Float",
+   "label": "Valve Width",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "valve_lami_gsm",
+   "fieldtype": "Float",
+   "label": "Valve GSM",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "description": "This field is read-only and cannot be modified.",
+   "fieldname": "valve_mb_wt",
+   "fieldtype": "Float",
+   "label": "Valve MB Weight",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "default": "0.000",
+   "depends_on": "eval: doc.number_of_ply == \"4\"  && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" ||  doc.bag_type == \"Back Seam with Stitch\" ||  doc.bag_type == \"Circular\" ||doc.bag_type == \"Stitched\"||doc.bag_type == \"Stitched with Gusset\"||doc.bag_type == \"Other\")",
+   "fieldname": "fourth_ply_weight",
+   "fieldtype": "Float",
+   "label": "Fourth Ply Weight",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "10",
+   "depends_on": "eval:(doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\") && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\" || doc.bag_type == \"Circular\"|| doc.bag_type == \"Stitched\" || doc.bag_type == \"Stitched with Gusset\"|| doc.bag_type == \"Other\" || doc.valve_or_open_mouth == \"Valve\")",
+   "fieldname": "markup_for_third_ply_area",
+   "fieldtype": "Int",
+   "label": "Markup for Third Ply Area"
+  },
+  {
+   "default": "10",
+   "depends_on": "eval:doc.number_of_ply == \"4\" && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\" || doc.bag_type == \"Circular\"|| doc.bag_type == \"Stitched\" || doc.bag_type == \"Stitched with Gusset\"|| doc.bag_type == \"Other\" || doc.valve_or_open_mouth == \"Valve\")",
+   "fieldname": "markup_for_fourth_ply_area",
+   "fieldtype": "Int",
+   "label": "Markup for Fourth Ply Area "
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:(doc.number_of_ply == \"2\"|| doc.number_of_ply == \"3\"|| doc.number_of_ply == \"4\") && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\" || doc.bag_type == \"Circular\" || doc.bag_type == \"Stitched\"|| doc.bag_type == \"Stitched with Gusset\"|| doc.bag_type == \"Other\" || doc.valve_or_open_mouth == \"Valve\")",
+   "fieldname": "second_ply_area",
+   "fieldtype": "Float",
+   "label": "Second Ply Area ",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:(doc.number_of_ply == \"3\"|| doc.number_of_ply == \"4\") && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\" || doc.bag_type == \"Circular\" || doc.bag_type == \"Stitched\"|| doc.bag_type == \"Stitched with Gusset\"|| doc.bag_type == \"Other\" || doc.valve_or_open_mouth == \"Valve\")",
+   "fieldname": "third_ply_area",
+   "fieldtype": "Float",
+   "label": "Third Ply Area",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "default": "0",
+   "depends_on": "eval:doc.number_of_ply == \"4\" && (doc.bag_type == \"--None--\" || doc.bag_type == \"Back Seam\" || doc.bag_type == \"Back Seam with Stitch\" || doc.bag_type == \"Circular\" || doc.bag_type == \"Stitched\"|| doc.bag_type == \"Stitched with Gusset\"|| doc.bag_type == \"Other\" || doc.valve_or_open_mouth == \"Valve\")",
+   "fieldname": "fourth_ply_area",
+   "fieldtype": "Float",
+   "label": "Fourth Ply Area",
+   "placeholder": "This field is calculated upon save",
+   "precision": "3"
+  },
+  {
+   "depends_on": "eval:doc.show_incoming_sample_sheet;",
+   "fieldname": "incoming_sample_data_section",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "incoming_sample_display",
+   "fieldtype": "HTML"
+  },
+  {
+   "default": "0",
+   "fieldname": "send_for_manufacturing_sample",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Send For Manufacturing Sample"
+  },
+  {
+   "fieldname": "column_break_ogbk",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bag_volume",
+   "fieldtype": "Float",
+   "label": "Incoming Bag Volume"
+  },
+  {
+   "fieldname": "manufacturing_bag_volume",
+   "fieldtype": "Float",
+   "label": "Manufacturing Bag Volume"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-12-29 05:05:25.136595",
+ "modified_by": "Administrator",
+ "module": "Tcb Crm",
+ "name": "Manufacturing Sample",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

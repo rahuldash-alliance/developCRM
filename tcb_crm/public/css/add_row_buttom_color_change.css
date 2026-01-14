@@ -1,0 +1,27 @@
+/* Change Add Row button background color in child tables */
+.grid-add-row,
+.grid-footer .grid-add-row,
+.btn.grid-add-row {
+    background-color: #10b981 !important;
+    /* Green color */
+    color: white !important;
+    border-color: #10b981 !important;
+}
+
+/* Hover effect */
+.grid-add-row:hover,
+.grid-footer .grid-add-row:hover,
+.btn.grid-add-row:hover {
+    background-color: #059669 !important;
+    /* Darker green on hover */
+    border-color: #059669 !important;
+}
+
+/* Focus state */
+.grid-add-row:focus,
+.grid-footer .grid-add-row:focus,
+.btn.grid-add-row:focus {
+    background-color: #10b981 !important;
+    border-color: #10b981 !important;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.3) !important;
+}

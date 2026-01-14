@@ -25,8 +25,8 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/tcb_crm/css/tcb_crm.css"
-# app_include_js = "/assets/tcb_crm/js/tcb_crm.js"
+app_include_css = "/assets/tcb_crm/css/add_row_buttom_color_change.css"
+# app_include_js = ["/assets/tcb_crm/js/common_util.js"] 
 
 # include js, css files in header of web template
 # web_include_css = "/assets/tcb_crm/css/tcb_crm.css"
@@ -43,8 +43,24 @@ app_license = "mit"
 # page_js = {"page" : "public/js/file.js"}
 
 # include js in doctype views
-# doctype_js = {"doctype" : "public/js/doctype.js"}
-# doctype_list_js = {"doctype" : "public/js/doctype_list.js"}
+doctype_js = {
+    "Opportunity": [
+        "public/js/manufacturing_sample_table_calculation.js",
+        "public/js/opportunity.js",
+        "public/js/incoming_sample.js"
+    ],
+    "Lead":[
+        "public/js/incoming_sample.js",
+        "public/js/lead/lead.js"
+    ],
+    "Quotation":[
+        "public/js/quotation.js"
+    ],
+    "Contact": [
+        "public/js/contact.js"
+    ]
+}
+doctype_list_js = {"Lead" : "public/js/lead/lead_list.js"}
 # doctype_tree_js = {"doctype" : "public/js/doctype_tree.js"}
 # doctype_calendar_js = {"doctype" : "public/js/doctype_calendar.js"}
 
@@ -53,7 +69,7 @@ app_license = "mit"
 # include app icons in desk
 # app_include_icons = "tcb_crm/public/icons.svg"
 
-# Home Pages
+# Home Pagesdoctype
 # ----------
 
 # application home page (will override Website Settings)
@@ -136,14 +152,41 @@ app_license = "mit"
 # Document Events
 # ---------------
 # Hook on document methods and events
-
 # doc_events = {
-# 	"*": {
-# 		"on_update": "method",
-# 		"on_cancel": "method",
-# 		"on_trash": "method"
-# 	}
+#     "Lead":{
+#         "on_update": "tcb_crm.doc_events.lead.update_incoming_sample_specification",
+#         "before_save": "tcb_crm.doc_events.lead.before_save"
+#     },
+#     "Opportunity": {
+#         "before_insert": "tcb_crm.doc_events.opportunity.set_order_size_from_lead",
+#         "before_save": "tcb_crm.doc_events.opportunity.before_save_opportunity"
+#     },
+#     "Quotation": {
+#         "validate": [ "tcb_crm.doc_events.quotation.on_validate"],
+#         "after_insert": "tcb_crm.doc_events.quotation.on_validate",
+#         "before_save": "tcb_crm.doc_events.quotation.before_save",
+#     }
 # }
+
+doc_events = {
+    "Lead": {
+        "on_update": "tcb_crm.doc_events.lead.update_incoming_sample_specification",
+        "before_save": "tcb_crm.doc_events.lead.before_save"
+    },
+    "Opportunity": {
+        "before_insert": "tcb_crm.doc_events.opportunity.set_order_size_from_lead",
+        "before_save": "tcb_crm.doc_events.opportunity.before_save_opportunity"
+    },
+    "Quotation": {
+        "before_save": 
+        [
+            "tcb_crm.doc_events.quotation.before_save"
+        ],  
+        "validate": "tcb_crm.doc_events.quotation.on_validate",    
+    }
+}
+
+
 
 # Scheduled Tasks
 # ---------------
@@ -174,16 +217,20 @@ app_license = "mit"
 # Overriding Methods
 # ------------------------------
 #
-# override_whitelisted_methods = {
-# 	"frappe.desk.doctype.event.event.get_events": "tcb_crm.event.get_events"
-# }
-#
+override_whitelisted_methods = {
+    "erpnext.crm.doctype.opportunity.opportunity.make_quotation": "tcb_crm.doc_events.quotation.make_quotation",
+    "erpnext.accounts.party.set_taxes":"tcb_crm.doc_events.party.set_taxes"
+
+
+}
+
+
 # each overriding function accepts a `data` argument;
 # generated from the base implementation of the doctype dashboard,
 # along with any modifications made in other Frappe apps
-# override_doctype_dashboards = {
-# 	"Task": "tcb_crm.task.get_dashboard_data"
-# }
+override_doctype_dashboards = {
+	"Lead": "tcb_crm.overrides.lead_dashboard.get_data"
+}
 
 # exempt linked doctypes from being automatically cancelled
 #
@@ -241,9 +288,3 @@ app_license = "mit"
 # default_log_clearing_doctypes = {
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
-
-# Translation
-# ------------
-# List of apps whose translatable strings should be excluded from this app's translations.
-# ignore_translatable_strings_from = []
-

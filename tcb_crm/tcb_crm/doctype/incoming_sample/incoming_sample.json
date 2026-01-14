@@ -1,0 +1,501 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "INC-.#####",
+ "creation": "2025-11-03 10:36:23.049176",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_w379",
+  "incoming_sample_id",
+  "specification_available",
+  "sample_received",
+  "number_of_sample",
+  "column_break_liks",
+  "account",
+  "lead",
+  "incoming_sample_date",
+  "location_of_the_sample",
+  "image_of_artwork_section",
+  "bag_artworkfront",
+  "column_break_yvtl",
+  "bag_artworkback",
+  "section_break_mw8l",
+  "column_break_ftsd",
+  "bag_material",
+  "bag_type",
+  "stitching_type",
+  "valve_or_open_mouth",
+  "top_patch_type",
+  "bottom_patch_type",
+  "valve_type",
+  "valve_material",
+  "valve_direction",
+  "bag_volume",
+  "image_of_artwork_column",
+  "number_of_ply",
+  "first_ply",
+  "second_ply",
+  "third_ply",
+  "fourth_ply",
+  "length",
+  "width",
+  "top_patch",
+  "bottom_patch",
+  "stitch_single_fold_mm",
+  "bopp_micron",
+  "extended_valve",
+  "gusset",
+  "valve_depth",
+  "perforation",
+  "first_ply_gsm",
+  "lamination_gsm",
+  "second_plygsm",
+  "third_ply_gsm",
+  "fourth_ply_gsm",
+  "bag_weight_grms",
+  "section_break_mzwk",
+  "column_break_ijhl",
+  "packing",
+  "colour_of_base_fabric",
+  "uv_s",
+  "uv_",
+  "griptech",
+  "gsm_for_griptech",
+  "item_description",
+  "column_break_gyrt",
+  "strength_weft",
+  "strength_warp",
+  "strength_patch",
+  "strength_seam",
+  "printing_colour_front",
+  "printing_colour_back",
+  "printing_colour_patch",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_w379",
+   "fieldtype": "Section Break",
+   "label": "Section"
+  },
+  {
+   "description": "Auto Generated On Save \u2714\ufe0f",
+   "fieldname": "incoming_sample_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Incoming Sample ID",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "specification_available",
+   "fieldtype": "Select",
+   "label": "Specification Available",
+   "options": "\nYes\nNo",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "sample_received",
+   "fieldtype": "Select",
+   "label": "Sample Received",
+   "options": "\nYes\nNo",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "number_of_sample",
+   "fieldtype": "Data",
+   "label": "Quantity of Sample"
+  },
+  {
+   "fieldname": "column_break_liks",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Auto Generated On Save \u2714\ufe0f",
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "label": "Account",
+   "options": "User",
+   "placeholder": "Search Accounts..."
+  },
+  {
+   "depends_on": "doc.doctype == \"Opportunity\"",
+   "fieldname": "lead",
+   "fieldtype": "Link",
+   "label": "Lead",
+   "options": "Lead",
+   "placeholder": "Search Leads..."
+  },
+  {
+   "fieldname": "incoming_sample_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Incoming Sample/Specs. Date"
+  },
+  {
+   "fieldname": "location_of_the_sample",
+   "fieldtype": "Link",
+   "label": "Location of the Sample",
+   "options": "Sample Locations"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "image_of_artwork_section",
+   "fieldtype": "Section Break",
+   "label": "Image Of Artwork"
+  },
+  {
+   "fieldname": "bag_artworkfront",
+   "fieldtype": "Attach",
+   "label": "Bag Artwork(Front) "
+  },
+  {
+   "fieldname": "column_break_yvtl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bag_artworkback",
+   "fieldtype": "Attach",
+   "label": "Bag Artwork(Back)"
+  },
+  {
+   "fieldname": "section_break_mw8l",
+   "fieldtype": "Section Break",
+   "label": "Information"
+  },
+  {
+   "fieldname": "column_break_ftsd",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bag_material",
+   "fieldtype": "Select",
+   "label": "Bag Material",
+   "options": "\nPaper\nPP\nBOPP\nOther",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "bag_type",
+   "fieldtype": "Select",
+   "label": "Bag Type",
+   "options": "\nBack Seam\nBack Seam with Stitch\nCircular\nStitched\nStitched with Gusset\nOther",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.bag_type==\"Back Seam with Stitch\" || doc.bag_type == \"Stitched\" || doc.bag_type == \"Stitched with Gusset\"",
+   "fieldname": "stitching_type",
+   "fieldtype": "Select",
+   "label": "Stitching Type",
+   "options": "\nEasy Open\nSingle Fold\nDouble fold",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "valve_or_open_mouth",
+   "fieldtype": "Select",
+   "label": "Valve or Open Mouth",
+   "options": "\nValve\nOpen Mouth",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.valve_or_open_mouth ==\"Valve\"\n",
+   "fieldname": "top_patch_type",
+   "fieldtype": "Select",
+   "label": "Top Patch Type",
+   "options": "\nNormal\nPaper\nMatelic\nHolographic\nOthers",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "bottom_patch_type",
+   "fieldtype": "Select",
+   "label": "Bottom Patch Type",
+   "options": "\nNormal\nPaper\nMatelic\nHolographic\nOthers",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.valve_or_open_mouth ==\"Valve\"\n",
+   "fieldname": "valve_type",
+   "fieldtype": "Select",
+   "label": "Valve Type",
+   "options": "\nNormal\nExtended\nPocket\nOther",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.valve_or_open_mouth==\"Valve\"\n",
+   "fieldname": "valve_material",
+   "fieldtype": "Select",
+   "label": "Valve Material",
+   "options": "\nPaper\nPP\nBOPP\nPE\nNon Woven\nOther",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.valve_or_open_mouth==\"Valve\"\n",
+   "fieldname": "valve_direction",
+   "fieldtype": "Select",
+   "label": "Valve Direction",
+   "options": "\nLeft\nRight",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "image_of_artwork_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "number_of_ply",
+   "fieldtype": "Select",
+   "label": "Number of Ply",
+   "options": "\n1\n2\n3\n4"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"1\" || doc.number_of_ply == \"2\" || doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "first_ply",
+   "fieldtype": "Select",
+   "label": "First Ply",
+   "options": "\nPP\nPaper\nLDPE\nNon Woven\nother",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"2\" || doc.number_of_ply ==  \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "second_ply",
+   "fieldtype": "Select",
+   "label": "Second Ply ",
+   "options": "\nPP\nPaper\nLDPE\nNon Woven\nother",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "third_ply",
+   "fieldtype": "Select",
+   "label": "Third Ply",
+   "options": "\nPP\nPaper\nLDPE\nNon Woven\nother",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"4\"",
+   "fieldname": "fourth_ply",
+   "fieldtype": "Select",
+   "label": "Fourth Ply",
+   "options": "\nPP\nPaper\nLDPE\nNon Woven\nother",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "length",
+   "fieldtype": "Data",
+   "label": "Length"
+  },
+  {
+   "fieldname": "width",
+   "fieldtype": "Data",
+   "label": "Width"
+  },
+  {
+   "depends_on": "eval:doc.valve_or_open_mouth ==\"Valve\" && doc.bag_type != \"Stitched with Gusset\"\n",
+   "fieldname": "top_patch",
+   "fieldtype": "Data",
+   "label": "Top Patch"
+  },
+  {
+   "depends_on": "eval:doc.bag_type != \"Stitched with Gusset\"\n",
+   "fieldname": "bottom_patch",
+   "fieldtype": "Data",
+   "label": "Bottom Patch"
+  },
+  {
+   "depends_on": "eval:doc.bag_type==\"Stitched with Gusset\"\n",
+   "fieldname": "gusset",
+   "fieldtype": "Data",
+   "label": "Gusset"
+  },
+  {
+   "depends_on": "eval:doc.bag_type==\"Back Seam with Stitch\" || doc.bag_type == \"Stitched\" || doc.bag_type == \"Stitched with Gusset\"",
+   "fieldname": "stitch_single_fold_mm",
+   "fieldtype": "Data",
+   "label": "Stitch Single fold mm"
+  },
+  {
+   "depends_on": "eval:doc.bag_material==\"BOPP\"\n",
+   "fieldname": "bopp_micron",
+   "fieldtype": "Data",
+   "label": "BOPP Micron"
+  },
+  {
+   "depends_on": "eval:doc.valve_type==\"Extended\"\n",
+   "fieldname": "extended_valve",
+   "fieldtype": "Data",
+   "label": "Extended Valve"
+  },
+  {
+   "depends_on": "eval:doc.valve_or_open_mouth ==\"Valve\"\n",
+   "fieldname": "valve_depth",
+   "fieldtype": "Data",
+   "label": "Valve Depth"
+  },
+  {
+   "fieldname": "perforation",
+   "fieldtype": "Data",
+   "label": "Perforation"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"2\" || doc.number_of_ply ==  \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "second_plygsm",
+   "fieldtype": "Data",
+   "label": "Second Ply GSM "
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "third_ply_gsm",
+   "fieldtype": "Data",
+   "label": "Third Ply GSM"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"4\"",
+   "fieldname": "fourth_ply_gsm",
+   "fieldtype": "Data",
+   "label": "Fourth Ply GSM"
+  },
+  {
+   "depends_on": "eval:doc.bag_material != \"Paper\"",
+   "fieldname": "lamination_gsm",
+   "fieldtype": "Data",
+   "label": "Lamination GSM"
+  },
+  {
+   "fieldname": "bag_weight_grms",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Bag Weight Grms."
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_mzwk",
+   "fieldtype": "Section Break",
+   "label": "Other Information"
+  },
+  {
+   "fieldname": "packing",
+   "fieldtype": "Select",
+   "label": "Packing",
+   "options": "\nPallet\nBale\nOthers",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "colour_of_base_fabric",
+   "fieldtype": "Select",
+   "label": "Colour of Base Fabric",
+   "options": "\nWhite\nBlack\nGreen\nRed\nYellow\nPink\nGray\nTransparent\nBrown",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.uv_s == \"Yes\"",
+   "fieldname": "uv_",
+   "fieldtype": "Data",
+   "label": "UV %"
+  },
+  {
+   "fieldname": "griptech",
+   "fieldtype": "Select",
+   "label": "GripTech",
+   "options": "\nYes\nNo",
+   "placeholder": "--None--"
+  },
+  {
+   "depends_on": "eval:doc.griptech == \"Yes\"",
+   "fieldname": "gsm_for_griptech",
+   "fieldtype": "Data",
+   "label": "GSM for Griptech"
+  },
+  {
+   "fieldname": "column_break_gyrt",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "strength_weft",
+   "fieldtype": "Data",
+   "label": "Strength Weft"
+  },
+  {
+   "fieldname": "strength_warp",
+   "fieldtype": "Data",
+   "label": "Strength Warp"
+  },
+  {
+   "fieldname": "strength_patch",
+   "fieldtype": "Data",
+   "label": "Strength patch"
+  },
+  {
+   "fieldname": "strength_seam",
+   "fieldtype": "Data",
+   "label": "Strength seam"
+  },
+  {
+   "fieldname": "printing_colour_front",
+   "fieldtype": "Data",
+   "label": "Printing Colour front"
+  },
+  {
+   "fieldname": "printing_colour_back",
+   "fieldtype": "Data",
+   "label": "Printing Colour back"
+  },
+  {
+   "fieldname": "printing_colour_patch",
+   "fieldtype": "Data",
+   "label": "Printing Colour Patch"
+  },
+  {
+   "description": "Format: Agent/Company Name / Item / Weight / Date",
+   "fieldname": "item_description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Item Description"
+  },
+  {
+   "default": "Packer Type : \nPacker Manufacturer : \nRunning Pressure : \nAutomatic Applicator : \nApplicator type : If applicator yes",
+   "description": "Packer Type : <br> \nPacker Manufacturer <br>\nRunning Pressure : <br>\nAutomatic Applicator : <br>\nApplicator type : If applicator yes",
+   "fieldname": "remarks",
+   "fieldtype": "Long Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "column_break_ijhl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.number_of_ply == \"1\" || doc.number_of_ply == \"2\" || doc.number_of_ply == \"3\" || doc.number_of_ply == \"4\"",
+   "fieldname": "first_ply_gsm",
+   "fieldtype": "Data",
+   "label": "First/Fabric GSM "
+  },
+  {
+   "fieldname": "uv_s",
+   "fieldtype": "Select",
+   "label": "UV",
+   "options": "\nYes\nNo",
+   "placeholder": "--None--"
+  },
+  {
+   "fieldname": "bag_volume",
+   "fieldtype": "Float",
+   "label": "Bag Volume",
+   "precision": "2"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-12-29 04:52:35.181460",
+ "modified_by": "Administrator",
+ "module": "Tcb Crm",
+ "name": "Incoming Sample",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

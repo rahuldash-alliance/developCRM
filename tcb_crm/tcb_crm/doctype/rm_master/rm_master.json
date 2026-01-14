@@ -1,0 +1,96 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "RM-.####",
+ "creation": "2025-06-30 13:04:29.848369",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_6tva",
+  "date",
+  "domestic_rs",
+  "import_usd",
+  "column_break_cald",
+  "rm_type",
+  "deemed_rs"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_6tva",
+   "fieldtype": "Section Break",
+   "label": "Alliance Polysacks RM Price"
+  },
+  {
+   "description": "INR / Per Mertic Tone",
+   "fieldname": "domestic_rs",
+   "fieldtype": "Float",
+   "label": "Domestic Rs.",
+   "placeholder": "Price In INR",
+   "precision": "2"
+  },
+  {
+   "description": "INR / Per Mertic Tone",
+   "fieldname": "deemed_rs",
+   "fieldtype": "Float",
+   "label": "Deemed Rs.",
+   "placeholder": "Price In INR",
+   "precision": "2"
+  },
+  {
+   "description": "USD / Per Mertic Tone",
+   "fieldname": "import_usd",
+   "fieldtype": "Float",
+   "label": "Import USD",
+   "placeholder": "Price In USD",
+   "precision": "2"
+  },
+  {
+   "fieldname": "column_break_cald",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Date",
+   "placeholder": "-- Select Date --",
+   "reqd": 1
+  },
+  {
+   "fieldname": "rm_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "RM Type",
+   "options": "RM Types",
+   "placeholder": "-- None --"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-21 20:08:29.056819",
+ "modified_by": "Administrator",
+ "module": "Tcb Crm",
+ "name": "RM Master",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

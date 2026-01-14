@@ -1,0 +1,437 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "CM-.####",
+ "creation": "2025-06-30 13:08:49.277022",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_0wok",
+  "date",
+  "alliance_polysacks_base_conversion_section",
+  "plain_bag_white_weight_great_70_grms_usd",
+  "plain_bag_white_weight_41_to_69_usd",
+  "for_small_bags_up_to_40_grms_usd",
+  "column_break_tvu8",
+  "plain_bag_white_weight_great_70_grms_inr",
+  "plain_bag_white_weight_41_to_69_inr",
+  "for_small_bags_up_to_40_grms_inr",
+  "alliance_polysacks_additional_conversion_section",
+  "for_transparent_fabricusd",
+  "for_uv_usd",
+  "for_palletization_usd",
+  "for_back_seam_bags_usd",
+  "for_griptech_bags_usd",
+  "for_printing_below_50000_bags_usd",
+  "for_extended_valve_usd",
+  "for_pocket_valve_usd",
+  "for_bopp_bags_usd",
+  "for_2_layer_bags_usd",
+  "column_break_gejh",
+  "for_transparent_fabricinr",
+  "for_uv_inr",
+  "for_palletization_inr",
+  "for_back_seam_bags_inr",
+  "for_griptech_bags_inr",
+  "for_printing_below_50000_bags_inr",
+  "for_extended_valve_inr",
+  "for_pocket_valve_inr",
+  "for_bopp_bags_inr",
+  "for_2_layer_bags_inr",
+  "conversion_for_us_customers_section",
+  "white_weight_plain_great_70_grms_usd",
+  "small_bags_up_to_40_grms_usd",
+  "transparent_fabricusd",
+  "back_seam_bags_usd",
+  "printing_below_50000_bags_usd",
+  "pocket_valve_usd",
+  "2_layer_bags_usd",
+  "column_break_8ijl",
+  "white_bag_plain_weight_41_to_69_usd",
+  "uv_usd",
+  "palletization_usd",
+  "griptech_bags_usd",
+  "extended_valve_usd",
+  "bopp_bags_usd"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_0wok",
+   "fieldtype": "Section Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "label": "Date",
+   "placeholder": "-- Select Date --"
+  },
+  {
+   "fieldname": "alliance_polysacks_base_conversion_section",
+   "fieldtype": "Section Break",
+   "label": "Alliance Polysacks Base Conversion"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "plain_bag_white_weight_great_70_grms_usd",
+   "fieldtype": "Float",
+   "label": "Plain Bag White Weight great 70 Grms USD",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "plain_bag_white_weight_41_to_69_usd",
+   "fieldtype": "Float",
+   "label": "Plain Bag White Weight 41 to 69 USD",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_small_bags_up_to_40_grms_usd",
+   "fieldtype": "Float",
+   "label": "For Small Bags up to 40 Grms USD",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "fieldname": "column_break_tvu8",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "plain_bag_white_weight_great_70_grms_inr",
+   "fieldtype": "Float",
+   "label": "Plain Bag White Weight great 70 Grms INR",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "plain_bag_white_weight_41_to_69_inr",
+   "fieldtype": "Float",
+   "label": "Plain Bag White Weight 41 to 69 INR",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_small_bags_up_to_40_grms_inr",
+   "fieldtype": "Float",
+   "label": "For Small Bags up to 40 Grms INR",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "fieldname": "alliance_polysacks_additional_conversion_section",
+   "fieldtype": "Section Break",
+   "label": "Alliance Polysacks Additional Conversion"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_transparent_fabricusd",
+   "fieldtype": "Float",
+   "label": "For Transparent fabric(USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_uv_usd",
+   "fieldtype": "Float",
+   "label": "For UV (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_palletization_usd",
+   "fieldtype": "Float",
+   "label": "For Palletization (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_back_seam_bags_usd",
+   "fieldtype": "Float",
+   "label": "For Back Seam Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_griptech_bags_usd",
+   "fieldtype": "Float",
+   "label": "For Griptech Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_printing_below_50000_bags_usd",
+   "fieldtype": "Float",
+   "label": "For Printing Below 50000 Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_extended_valve_usd",
+   "fieldtype": "Float",
+   "label": "For Extended Valve (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_pocket_valve_usd",
+   "fieldtype": "Float",
+   "label": "For Pocket valve (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_bopp_bags_usd",
+   "fieldtype": "Float",
+   "label": "For Bopp Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "for_2_layer_bags_usd",
+   "fieldtype": "Float",
+   "label": "For 2 Layer Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "fieldname": "column_break_gejh",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_transparent_fabricinr",
+   "fieldtype": "Float",
+   "label": "For Transparent fabric(INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_uv_inr",
+   "fieldtype": "Float",
+   "label": "For UV (INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_palletization_inr",
+   "fieldtype": "Float",
+   "label": "For Palletization (INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_back_seam_bags_inr",
+   "fieldtype": "Float",
+   "label": "For Back Seam Bags (INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_griptech_bags_inr",
+   "fieldtype": "Float",
+   "label": "For Griptech Bags (INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_printing_below_50000_bags_inr",
+   "fieldtype": "Float",
+   "label": "For Printing Below 50000 Bags (INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_extended_valve_inr",
+   "fieldtype": "Float",
+   "label": "For Extended Valve (INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_pocket_valve_inr",
+   "fieldtype": "Float",
+   "label": "For Pocket valve (INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_bopp_bags_inr",
+   "fieldtype": "Float",
+   "label": "For Bopp Bags (INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per KG",
+   "fieldname": "for_2_layer_bags_inr",
+   "fieldtype": "Float",
+   "label": "For 2 Layer Bags (INR)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "fieldname": "conversion_for_us_customers_section",
+   "fieldtype": "Section Break",
+   "label": "Conversion For US Customers"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "white_weight_plain_great_70_grms_usd",
+   "fieldtype": "Float",
+   "label": "White Weight Plain great 70 Grms USD",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "small_bags_up_to_40_grms_usd",
+   "fieldtype": "Float",
+   "label": "Small Bags up to 40 Grms USD",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "transparent_fabricusd",
+   "fieldtype": "Float",
+   "label": "Transparent fabric(USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "back_seam_bags_usd",
+   "fieldtype": "Float",
+   "label": "Back Seam Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "printing_below_50000_bags_usd",
+   "fieldtype": "Float",
+   "label": "Printing Below 50000 Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "pocket_valve_usd",
+   "fieldtype": "Float",
+   "label": "Pocket valve (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "2_layer_bags_usd",
+   "fieldtype": "Float",
+   "label": "2 Layer Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "fieldname": "column_break_8ijl",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "white_bag_plain_weight_41_to_69_usd",
+   "fieldtype": "Float",
+   "label": "White Bag Plain Weight 41 to 69 USD",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "uv_usd",
+   "fieldtype": "Float",
+   "label": "UV (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "palletization_usd",
+   "fieldtype": "Float",
+   "label": "Palletization (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "griptech_bags_usd",
+   "fieldtype": "Float",
+   "label": "Griptech Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "extended_valve_usd",
+   "fieldtype": "Float",
+   "label": "Extended Valve (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  },
+  {
+   "description": "Per Mertic Tone",
+   "fieldname": "bopp_bags_usd",
+   "fieldtype": "Float",
+   "label": "Bopp Bags (USD)",
+   "placeholder": "Enter Value",
+   "precision": "2"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-12-18 23:45:44.970692",
+ "modified_by": "Administrator",
+ "module": "Tcb Crm",
+ "name": "Conversion Master",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
