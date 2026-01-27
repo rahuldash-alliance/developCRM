@@ -3,7 +3,7 @@ import frappe
 from frappe import _
 from frappe.model.mapper import get_mapped_doc
 from frappe.utils import flt
-from tcb_crm.utils.currency import convert_currency
+from tcb_crm.tcb_crm.utils.currency import convert_currency
 import json
 import traceback
 
