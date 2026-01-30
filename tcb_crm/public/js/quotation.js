@@ -61,34 +61,59 @@ frappe.ui.form.on("Quotation", {
 
         // Manual "force refresh" for saved quotations
         if (!frm.doc.__islocal) {
+            // frm.add_custom_button(
+            //     __("Refresh USD→INR (force)"),
+            //     () => {
+            //         frappe.call({
+            //             method: "tcb_crm.doc_events.quotation.refresh_quotation_exchange_rate",
+            //             args: { name: frm.doc.name },
+            //             freeze: true,
+            //             freeze_message: __("Refreshing USD→INR rate..."),
+            //             callback(r) {
+            //                 if (r.message && r.message.success) {
+            //                     frm.reload_doc();
+            //                     frappe.show_alert({
+            //                         message: __(
+            //                             "USD→INR refreshed: {0} — {1}",
+            //                             [r.message.new_rate, r.message.provider]
+            //                         ),
+            //                         indicator: "green",
+            //                     });
+            //                 } else {
+            //                     frappe.msgprint(
+            //                         __(
+            //                             "Unable to refresh the USD→INR rate. {0}",
+            //                             [r.message ? r.message.message || "" : ""]
+            //                         )
+            //                     );
+            //                 }
+            //             },
+            //         });
+            //     },
+            //     __("Actions")
+            // );
+
             frm.add_custom_button(
-                __("Refresh USD→INR (force)"),
+                __("Quot as per specification"),
                 () => {
-                    frappe.call({
-                        method: "tcb_crm.doc_events.quotation.refresh_quotation_exchange_rate",
-                        args: { name: frm.doc.name },
-                        freeze: true,
-                        freeze_message: __("Refreshing USD→INR rate..."),
-                        callback(r) {
-                            if (r.message && r.message.success) {
-                                frm.reload_doc();
-                                frappe.show_alert({
-                                    message: __(
-                                        "USD→INR refreshed: {0} — {1}",
-                                        [r.message.new_rate, r.message.provider]
-                                    ),
-                                    indicator: "green",
-                                });
-                            } else {
-                                frappe.msgprint(
-                                    __(
-                                        "Unable to refresh the USD→INR rate. {0}",
-                                        [r.message ? r.message.message || "" : ""]
-                                    )
-                                );
-                            }
-                        },
+                    frappe.set_route("query-report", "Quotation Specification History", {
+                        quotation: frm.doc.name
                     });
+                },
+                __("Actions")
+            );
+
+            frm.add_custom_button(
+                __("Quot for the Customer"),
+                () => {
+                    if (frm.doc.contact_person) {
+                        // frappe.msgprint("Debug: Opening report for " + frm.doc.contact_person);
+                        frappe.set_route("query-report", "Customer Quotation History", {
+                            contact: frm.doc.contact_person
+                        });
+                    } else {
+                        frappe.msgprint(__("Please select a Contact Person first."));
+                    }
                 },
                 __("Actions")
             );
